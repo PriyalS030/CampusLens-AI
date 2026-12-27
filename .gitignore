@@ -1,0 +1,4 @@
+feedback.csv
+__pycache__/
+.venv/
+index_c*

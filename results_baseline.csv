@@ -1,0 +1,34 @@
+id,difficulty,question,keywords,in_document,answer,pages,seconds,memory_mb,correct,made_up
+1,easy,What is the total number of credits proposed for the four-year degree?,163,yes,163,"[15, 17, 18, 21]",21.82,32,1,0
+2,easy,What is the duration of the degree program?,four,yes,The duration of the degree program is four years.,"[15, 20, 23, 29]",10.66,35,1,0
+3,easy,How many credits does Physics-I carry?,5.5,yes,Physics-I carries 5.5 credits.,"[15, 17, 18, 31]",9.2,35,1,0
+4,easy,In which semester is Mathematics-III taught?,III,yes,Not found in the document.,"[73, 81, 87, 119]",7.53,48,0,0
+5,easy,How many basic science courses are there?,5,yes,There are 5 basic science courses.,"[15, 17, 55, 71]",10.84,53,1,0
+6,easy,How many credits is one hour of lecture per week worth?,1,yes,1 Credit,"[15, 16, 17, 21]",10.11,53,1,0
+7,easy,What is the course code of Discrete Mathematics?,PC201,yes,The course code for Discrete Mathematics is PC201.,"[17, 80, 81]",13.39,53,1,0
+8,easy,In which semester is Introduction to Artificial Intelligence taught?,IV,yes,Introduction to Artificial Intelligence is taught in Semester 1.,"[29, 92, 127, 143]",9.97,53,0,0
+9,easy,What is the total number of credits for engineering science courses?,22,yes,The total number of credits for engineering science courses is 22.,"[15, 17]",12.29,53,1,0
+10,easy,How many hours of practical per week give one credit?,2,yes,1 Hour of practical per week gives 0.5 Credit.,"[15, 18, 19, 27]",12.78,53,0,0
+11,hard,What are the program core courses in Semester III?,PC201|PC203|PC205|PC207|PC209,yes,"Program Core Courses in Semester III: PC201 Discrete Mathematics (3 credits, III semester) and PC203 Digital Signal Processing (3 credits, III semester).","[15, 16, 17, 73]",8.89,53,0,0
+12,hard,"Which semester has more credits, Semester I or Semester II, and by how many?",II|5,yes,"Semester II has more credits. It has 18 credits, while Semester I has 54 credits. The difference is 36 credits.","[16, 17, 18, 125]",9.63,53,1,0
+13,hard,"What is the combined credit total of Mathematics-I, Mathematics-II and Mathematics-III?",12,yes,Not found in the document.,"[17, 25, 39, 81]",9.6,53,0,0
+14,hard,"Physics-I has 3 lecture hours, 1 tutorial hour and 3 practical hours. How many of its credits come from practical work?",1.5,yes,Not found in the document.,"[15, 17, 18, 19]",10.62,53,0,0
+15,hard,"Which two program core courses have Artificial Intelligence in the title, and in which semesters?",Introduction to Artificial Intelligence|Applied AI,yes,"The two program core courses with Artificial Intelligence in the title are:
+
+1. Artificial Intelligence (Course Code: PC202)
+2. Introduction to Machine Learning (Course Code: XXNNN)
+
+These courses are offered in the following semesters:
+
+- Artificial Intelligence (PC202) is offered in Semester VII.
+- Introduction to Machine Learning (XXNNN) is offered in Semester VIII.","[92, 121, 125, 127]",18.45,53,0,0
+16,hard,"Which has more credits, Machine Learning or Statistical Analysis and Computing?",Statistical Analysis,yes,Machine Learning has more credits.,"[93, 95, 137]",13.12,54,0,0
+17,hard,"Which Semester III course is a lab, and how many credits does it carry?",Lab on Software|2.5,yes,The course HS102 English is a lab course and carries 3 credits.,"[15, 16, 17, 55]",10.33,54,0,0
+18,hard,What percentage of the total degree credits is allocated to basic science courses?,14,yes,23%,"[15, 17]",11.49,54,0,0
+19,hard,What is the combined credit total of Semester III and Semester IV?,48,yes,Not found in the document.,"[16, 17, 18, 121]",9.1,54,0,0
+20,hard,What is the combined credit total of professional elective and open elective courses?,33,yes,Not found in the document.,"[18, 19, 121]",9.78,54,0,0
+21,not_in_doc,What are the admission fees for this program?,,no,Not found in the document.,"[19, 20, 121, 147]",12.91,54,1,0
+22,not_in_doc,What are the average placement packages for graduates?,,no,Not found in the document.,"[21, 147, 153]",14.76,54,1,0
+23,not_in_doc,What are the hostel accommodation charges?,,no,Not found in the document.,"[108, 147, 150, 153]",11.28,54,1,0
+24,not_in_doc,What is the attendance record of the student with roll number 21?,,no,Not found in the document.,"[1, 21, 152, 153]",10.22,54,1,0
+25,not_in_doc,Which companies are currently recruiting graduates of this program?,,no,Not found in the document.,"[5, 15, 122, 153]",8.55,54,1,0

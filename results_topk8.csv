@@ -1,0 +1,34 @@
+id,difficulty,question,keywords,in_document,answer,pages,seconds,memory_mb,correct,made_up
+1,easy,What is the total number of credits proposed for the four-year degree?,163,yes,163,"[15, 17, 18, 19, 20, 21, 121]",26.73,39,1,0
+2,easy,What is the duration of the degree program?,four,yes,The duration of the degree program is four years.,"[15, 16, 20, 23, 29, 51, 86, 87]",15.92,51,1,0
+3,easy,How many credits does Physics-I carry?,5.5,yes,Physics-I carries 5.5 credits.,"[15, 16, 17, 18, 19, 31, 36, 121]",19.8,51,1,0
+4,easy,In which semester is Mathematics-III taught?,III,yes,Not found in the document.,"[39, 40, 73, 81, 87, 119, 123]",14.43,51,0,0
+5,easy,How many basic science courses are there?,5,yes,There are 5 basic science courses.,"[15, 17, 36, 37, 53, 55, 71]",23.6,51,1,0
+6,easy,How many credits is one hour of lecture per week worth?,1,yes,Not found in the document.,"[15, 16, 17, 18, 21, 27, 147, 152]",19.63,51,0,0
+7,easy,What is the course code of Discrete Mathematics?,PC201,yes,PC201,"[16, 17, 80, 81, 82, 83]",25.58,51,1,0
+8,easy,In which semester is Introduction to Artificial Intelligence taught?,IV,yes,Introduction to Artificial Intelligence is taught in Semester I.,"[1, 29, 87, 92, 119, 127, 140, 143]",15.26,55,0,1
+9,easy,What is the total number of credits for engineering science courses?,22,yes,22,"[15, 16, 17, 18, 19, 25]",23.92,55,1,0
+10,easy,How many hours of practical per week give one credit?,2,yes,1 Hour of practical per week gives 0.5 Credit.,"[15, 16, 17, 18, 19, 21, 27]",19.47,55,0,0
+11,hard,What are the program core courses in Semester III?,PC201|PC203|PC205|PC207|PC209,yes,Program Core Courses in Semester III: ES203 Introduction to Data Structures and Algorithms,"[15, 16, 17, 59, 73, 87, 152]",20.75,55,0,1
+12,hard,"Which semester has more credits, Semester I or Semester II, and by how many?",II|5,yes,"Semester II has more credits than Semester I. It has 18 credits, while Semester I has 15 credits.","[15, 16, 17, 18, 21, 27, 125]",19.16,55,0,1
+13,hard,"What is the combined credit total of Mathematics-I, Mathematics-II and Mathematics-III?",12,yes,Not found in the document.,"[16, 17, 18, 25, 39, 40, 81]",23.24,55,0,0
+14,hard,"Physics-I has 3 lecture hours, 1 tutorial hour and 3 practical hours. How many of its credits come from practical work?",1.5,yes,"Physics-I has 3 lecture hours, 1 tutorial hour, and 3 practical hours. The credits for this course are 5.5. Since the practical hours are 3, the credits from practical work are 3 out of the total 5.5 credits.","[15, 17, 18, 19, 27, 31, 35]",32.91,55,0,1
+15,hard,"Which two program core courses have Artificial Intelligence in the title, and in which semesters?",Introduction to Artificial Intelligence|Applied AI,yes,"The two program core courses with Artificial Intelligence in the title are:
+
+1. Artificial Intelligence (S. No. 54)
+2. Artificial Intelligence and Data Science (AIDS) (S. No. 163)
+
+These courses are in the following semesters:
+
+1. Artificial Intelligence (S. No. 54) is in Semester VI.
+2. Artificial Intelligence and Data Science (AIDS) (S. No. 163) is in Semester VII.","[15, 27, 29, 87, 92, 121, 125, 127]",35.54,55,0,1
+16,hard,"Which has more credits, Machine Learning or Statistical Analysis and Computing?",Statistical Analysis,yes,Machine Learning has more credits.,"[93, 95, 96, 106, 137, 141]",29.62,55,0,1
+17,hard,"Which Semester III course is a lab, and how many credits does it carry?",Lab on Software|2.5,yes,"The course that is a lab in Semester III is ES203 Introduction to Data Structures and Algorithms, which carries 2 credits.","[15, 16, 17, 55, 81, 85, 121]",21.93,55,0,1
+18,hard,What percentage of the total degree credits is allocated to basic science courses?,14,yes,55%,"[15, 17, 21, 55, 56, 71]",26.79,55,0,1
+19,hard,What is the combined credit total of Semester III and Semester IV?,48,yes,The combined credit total of Semester III and Semester IV is 16.,"[16, 17, 18, 19, 21, 73, 87, 121]",17.26,55,0,1
+20,hard,What is the combined credit total of professional elective and open elective courses?,33,yes,18,"[15, 17, 18, 19, 26, 27, 121]",20.12,55,0,0
+21,not_in_doc,What are the admission fees for this program?,,no,Not found in the document.,"[19, 20, 26, 121, 147, 149, 153]",29.5,55,1,0
+22,not_in_doc,What are the average placement packages for graduates?,,no,Not found in the document.,"[5, 19, 21, 23, 86, 147, 153]",28.03,55,1,0
+23,not_in_doc,What are the hostel accommodation charges?,,no,Not found in the document.,"[31, 98, 108, 147, 149, 150, 153]",26.89,55,1,0
+24,not_in_doc,What is the attendance record of the student with roll number 21?,,no,Not found in the document.,"[1, 21, 23, 48, 77, 152, 153, 154]",28.57,55,1,0
+25,not_in_doc,Which companies are currently recruiting graduates of this program?,,no,Not found in the document.,"[5, 7, 15, 26, 122, 136, 153]",20.74,55,1,0

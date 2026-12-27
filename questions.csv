@@ -1,0 +1,26 @@
+id,difficulty,question,keywords,in_document
+1,easy,What is the total number of credits proposed for the four-year degree?,163,yes
+2,easy,What is the duration of the degree program?,four,yes
+3,easy,How many credits does Physics-I carry?,5.5,yes
+4,easy,In which semester is Mathematics-III taught?,III,yes
+5,easy,How many basic science courses are there?,5,yes
+6,easy,How many credits is one hour of lecture per week worth?,1,yes
+7,easy,What is the course code of Discrete Mathematics?,PC201,yes
+8,easy,In which semester is Introduction to Artificial Intelligence taught?,IV,yes
+9,easy,What is the total number of credits for engineering science courses?,22,yes
+10,easy,How many hours of practical per week give one credit?,2,yes
+11,hard,What are the program core courses in Semester III?,PC201|PC203|PC205|PC207|PC209,yes
+12,hard,"Which semester has more credits, Semester I or Semester II, and by how many?",II|5,yes
+13,hard,"What is the combined credit total of Mathematics-I, Mathematics-II and Mathematics-III?",12,yes
+14,hard,"Physics-I has 3 lecture hours, 1 tutorial hour and 3 practical hours. How many of its credits come from practical work?",1.5,yes
+15,hard,"Which two program core courses have Artificial Intelligence in the title, and in which semesters?",Introduction to Artificial Intelligence|Applied AI,yes
+16,hard,"Which has more credits, Machine Learning or Statistical Analysis and Computing?",Statistical Analysis,yes
+17,hard,"Which Semester III course is a lab, and how many credits does it carry?",Lab on Software|2.5,yes
+18,hard,What percentage of the total degree credits is allocated to basic science courses?,14,yes
+19,hard,What is the combined credit total of Semester III and Semester IV?,48,yes
+20,hard,What is the combined credit total of professional elective and open elective courses?,33,yes
+21,not_in_doc,What are the admission fees for this program?,,no
+22,not_in_doc,What are the average placement packages for graduates?,,no
+23,not_in_doc,What are the hostel accommodation charges?,,no
+24,not_in_doc,What is the attendance record of the student with roll number 21?,,no
+25,not_in_doc,Which companies are currently recruiting graduates of this program?,,no
